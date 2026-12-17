@@ -1,0 +1,6 @@
+{
+  "name": "Bitty City",
+  "description": "A colorful 2.5D pixel-art superhero city game with custom pixel-painted heroes, ground exploration, super speed, jumping, and free flight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
